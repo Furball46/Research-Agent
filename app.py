@@ -37,8 +37,9 @@ MAX_ROUNDS = 2              # how many times the agent may go back for more rese
 RESULTS_PER_QUERY = 4       # search results to keep per query, per search engine
 MAX_ARTICLES_TO_READ = 8    # how many full articles to download and read
 MAX_CHARS_PER_ARTICLE = 2500
-# "gemini-flash-latest" always points to Google's newest Flash model (free tier).
-MODEL_CHOICES = ["gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash"]
+# Free-tier Gemini models. The first one is the default. If a name stops working,
+# the app automatically finds another model your key can use.
+MODEL_CHOICES = ["gemini-3.5-flash", "gemini-2.5-flash"]
 
 FORMATS = {
     "X / Twitter thread": (
